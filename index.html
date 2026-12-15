@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FATHIMANUZRA — B.Tech Information Technology Student, Aspiring Software Developer, and Web Development Enthusiast. Personal portfolio website." />
+  <meta name="theme-color" content="#05070e" />
+  <title>FATHIMANUZRA | B.Tech IT Student &amp; Aspiring Software Developer</title>
+
+  <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans & JetBrains Mono (non-blocking load) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" />
+  </noscript>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Lightweight Page Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-ring"></div>
+      <span class="preloader-brand">FN</span>
+    </div>
+  </div>
+
+  <!-- Futuristic Ambient Background -->
+  <div class="bg-ambient" aria-hidden="true">
+    <canvas id="bg-particles" class="bg-particles"></canvas>
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo" aria-label="FATHIMANUZRA Home">
+        <span class="logo-mark" aria-hidden="true">FN</span>
+        <span class="logo-text">FATHIMANUZRA</span>
+      </a>
+
+      <nav id="nav-menu" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        id="hamburger"
+        class="hamburger"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero section">
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="hero-status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>IT Student &bull; Open to Learning &amp; Opportunities</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">FATHIMANUZRA</h1>
+          <p class="hero-degree">B.Tech Information Technology Student</p>
+
+          <div class="hero-typing-wrapper" aria-live="polite">
+            <span class="typing-prefix">&gt;_</span>
+            <span id="typed-text" class="typed-text">Aspiring Software Developer</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-intro">
+            I'm Fathima Nuzra, a B.Tech Information Technology student passionate about technology, programming and building creative digital solutions. I enjoy exploring new technologies, developing my technical skills and turning innovative ideas into practical projects.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>EXPLORE MY WORK</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>CONTACT ME</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <!-- EDITABLE: Replace href attributes below with your real profile links -->
+          <div class="hero-socials" aria-label="Social Media Links">
+            <a href="#contact" class="social-icon-link" data-placeholder-label="GitHub Profile" data-placeholder-note="Update your GitHub URL in index.html" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+            </a>
+            <a href="#contact" class="social-icon-link" data-placeholder-label="LinkedIn Profile" data-placeholder-note="Update your LinkedIn URL in index.html" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+            <a href="#contact" class="social-icon-link" data-placeholder-label="Instagram Profile" data-placeholder-note="Update your Instagram URL in index.html" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+            </a>
+            <a href="#contact" class="social-icon-link" aria-label="Email Contact">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="150">
+          <div class="hero-avatar-stage">
+            <div class="avatar-orbit avatar-orbit-outer" aria-hidden="true"></div>
+            <div class="avatar-orbit avatar-orbit-inner" aria-hidden="true"></div>
+            <div class="avatar-glow" aria-hidden="true"></div>
+            <div class="avatar-frame">
+              <img
+                src="./images/profile.jpg"
+                alt="Fathima Nuzra profile illustration placeholder"
+                class="avatar-img"
+                width="360"
+                height="360"
+              />
+            </div>
+            <div class="floating-badge floating-badge-top glass-card">
+              <span class="badge-icon" aria-hidden="true">&lt;/&gt;</span>
+              <span>B.Tech IT</span>
+            </div>
+            <div class="floating-badge floating-badge-bottom glass-card">
+              <span class="badge-icon" aria-hidden="true">&#9889;</span>
+              <span>Tech Explorer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span class="scroll-text">Scroll Down</span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 // Introduction</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image-col reveal">
+            <div class="about-image-card glass-card">
+              <div class="about-image-wrapper">
+                <img
+                  src="./images/profile.jpg"
+                  alt="Fathima Nuzra portrait placeholder"
+                  class="about-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="about-image-caption">
+                <span class="caption-name">Fathima Nuzra</span>
+                <span class="caption-role">B.Tech Information Technology</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text-col reveal" data-delay="120">
+            <div class="about-prose glass-card">
+              <p>
+                I'm Fathima Nuzra, currently pursuing B.Tech in Information Technology. I am passionate about learning new technologies, programming and web development.
+              </p>
+              <p>
+                I believe in continuous learning and improving my technical knowledge. My goal is to become a skilled IT professional and contribute to innovative technology solutions.
+              </p>
+              <p>
+                I enjoy solving problems, exploring new tools and creating meaningful projects.
+              </p>
+
+              <div class="about-cta">
+                <!-- EDITABLE: Replace ./assets/resume.pdf with your actual CV when ready -->
+                <a
+                  href="./assets/resume.pdf"
+                  download="FathimaNuzra_CV_Placeholder.pdf"
+                  class="btn btn-primary"
+                  id="download-cv-btn"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                  <span>Download CV</span>
+                </a>
+                <span class="cv-note">Placeholder PDF included &mdash; ready to replace with your CV</span>
+              </div>
+            </div>
+
+            <div class="highlight-cards">
+              <article class="highlight-card glass-card">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                  </svg>
+                </div>
+                <h3>Degree</h3>
+                <p>B.Tech in Information Technology</p>
+              </article>
+
+              <article class="highlight-card glass-card">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <h3>Focus Area</h3>
+                <p>Programming &amp; Web Development</p>
+              </article>
+
+              <article class="highlight-card glass-card">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 6v6l4 2"></path>
+                  </svg>
+                </div>
+                <h3>Mindset</h3>
+                <p>Continuous Learning &amp; Problem Solving</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section id="education" class="education section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 // Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Primary Education Timeline Entry -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <!-- EDITABLE: Update Academic Year below -->
+                <span class="timeline-badge">Academic Year: [20XX &ndash; 20XX]</span>
+                <span class="timeline-tag">Pursuing</span>
+              </div>
+              <h3 class="timeline-degree">Bachelor of Technology (B.Tech)</h3>
+              <p class="timeline-dept">Department: Information Technology (IT)</p>
+              <!-- EDITABLE: Replace with your college / university name -->
+              <p class="timeline-institution">
+                <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l8-4v18"></path>
+                  <path d="M19 21V11l-6-4"></path>
+                </svg>
+                <span>Institution: [Your College / University Name]</span>
+              </p>
+              <p class="timeline-desc">
+                Building a strong academic foundation in programming, web technologies, database management systems, computer networks, operating systems, and cloud computing.
+              </p>
+            </div>
+          </article>
+
+          <!-- Secondary Editable Placeholder Timeline Entry -->
+          <article class="timeline-item reveal" data-delay="120">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-card glass-card timeline-card-muted">
+              <div class="timeline-top">
+                <!-- EDITABLE: Update Academic Year or remove if not needed -->
+                <span class="timeline-badge">Academic Year: [20XX &ndash; 20XX]</span>
+                <span class="timeline-tag timeline-tag-editable">Editable Placeholder</span>
+              </div>
+              <h3 class="timeline-degree">Higher Secondary Education (Class XII)</h3>
+              <p class="timeline-dept">Stream: [Science / Computer Science]</p>
+              <p class="timeline-institution">
+                <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l8-4v18"></path>
+                  <path d="M19 21V11l-6-4"></path>
+                </svg>
+                <span>Institution: [Your School Name]</span>
+              </p>
+              <p class="timeline-desc">
+                Editable timeline entry &mdash; customize this card with your school name, stream, academic years, or key highlights.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS SECTION ==================== -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 // Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">
+            Initial foundational technologies, core IT subjects, and developer tools I am learning and working with.
+          </p>
+        </div>
+
+        <!-- Interactive Category Filter -->
+        <div class="skills-filter reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="programming" role="tab" aria-selected="false">Programming</button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Development</button>
+          <button type="button" class="filter-btn" data-filter="core-it" role="tab" aria-selected="false">Core IT Knowledge</button>
+          <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools</button>
+        </div>
+
+        <div class="skills-categories">
+          <!-- Category 1: Programming -->
+          <div class="skill-category-block glass-card reveal" data-category="programming">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Programming</h3>
+                <span class="skill-cat-label">Core Languages</span>
+              </div>
+            </div>
+            <div class="skill-items-grid">
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">C</span>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">Python</span>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">Java</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Web Development -->
+          <div class="skill-category-block glass-card reveal" data-category="web" data-delay="80">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Web Development</h3>
+                <span class="skill-cat-label">Frontend Foundations</span>
+              </div>
+            </div>
+            <div class="skill-items-grid">
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">HTML</span>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">CSS</span>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Core IT Knowledge -->
+          <div class="skill-category-block glass-card reveal" data-category="core-it" data-delay="160">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Core IT Knowledge</h3>
+                <span class="skill-cat-label">Systems &amp; Architecture</span>
+              </div>
+            </div>
+            <div class="skill-items-grid">
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">Computer Networks</span>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">Database Management Systems</span>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">Operating Systems</span>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">Cloud Computing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Tools -->
+          <div class="skill-category-block glass-card reveal" data-category="tools" data-delay="240">
+            <div class="skill-category-header">
+              <div class="skill-cat-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Tools</h3>
+                <span class="skill-cat-label">Developer Workflow</span>
+              </div>
+            </div>
+            <div class="skill-items-grid">
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">Git</span>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">GitHub</span>
+              </div>
+              <div class="skill-pill">
+                <span class="skill-dot"></span>
+                <span class="skill-name">VS Code</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MY PROJECTS SECTION ==================== -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 // Showcase</span>
+          <h2 class="section-title">My Projects</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">
+            Editable project showcase templates ready to be updated with my upcoming builds, source code repositories, and live demos.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- EDITABLE PROJECT CARD 1 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-media">
+              <img
+                src="./images/projects/project-1.jpg"
+                alt="Project Placeholder 1 preview graphic"
+                class="project-img"
+                loading="lazy"
+              />
+              <span class="project-status-badge">Editable Template</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project Title 01 &mdash; [Web App Placeholder]</h3>
+              <p class="project-desc">
+                Editable placeholder description. Replace this text with a concise overview of your web project, its core purpose, and what you built or learned.
+              </p>
+              <div class="project-tech" aria-label="Technologies used">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <!-- EDITABLE: Replace href with your actual GitHub repository URL -->
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-outline"
+                  data-placeholder-label="Project 01 GitHub Repo"
+                  data-placeholder-note="Replace the href on this button in index.html with your repository URL."
+                >
+                  <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <!-- EDITABLE: Replace href with your actual Live Demo URL -->
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-glow"
+                  data-placeholder-label="Project 01 Live Demo"
+                  data-placeholder-note="Replace the href on this button in index.html with your deployed demo URL."
+                >
+                  <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- EDITABLE PROJECT CARD 2 -->
+          <article class="project-card glass-card reveal" data-delay="120">
+            <div class="project-media">
+              <img
+                src="./images/projects/project-2.jpg"
+                alt="Project Placeholder 2 preview graphic"
+                class="project-img"
+                loading="lazy"
+              />
+              <span class="project-status-badge">Editable Template</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project Title 02 &mdash; [Software Tool Placeholder]</h3>
+              <p class="project-desc">
+                Editable placeholder description. Add details about a Python, Java, or C-based software utility, problem statement, and key technical features here.
+              </p>
+              <div class="project-tech" aria-label="Technologies used">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">DBMS</span>
+                <span class="tech-tag">Git</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-outline"
+                  data-placeholder-label="Project 02 GitHub Repo"
+                  data-placeholder-note="Replace the href on this button in index.html with your repository URL."
+                >
+                  <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-glow"
+                  data-placeholder-label="Project 02 Live Demo"
+                  data-placeholder-note="Replace the href on this button in index.html with your deployed demo URL."
+                >
+                  <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- EDITABLE PROJECT CARD 3 -->
+          <article class="project-card glass-card reveal" data-delay="240">
+            <div class="project-media">
+              <img
+                src="./images/projects/project-3.jpg"
+                alt="Project Placeholder 3 preview graphic"
+                class="project-img"
+                loading="lazy"
+              />
+              <span class="project-status-badge">Editable Template</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project Title 03 &mdash; [Academic / Cloud Placeholder]</h3>
+              <p class="project-desc">
+                Editable placeholder description. Showcase an academic mini-project, cloud deployment, or networking lab solution once ready.
+              </p>
+              <div class="project-tech" aria-label="Technologies used">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Cloud</span>
+                <span class="tech-tag">Networks</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-outline"
+                  data-placeholder-label="Project 03 GitHub Repo"
+                  data-placeholder-note="Replace the href on this button in index.html with your repository URL."
+                >
+                  <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-glow"
+                  data-placeholder-label="Project 03 Live Demo"
+                  data-placeholder-note="Replace the href on this button in index.html with your deployed demo URL."
+                >
+                  <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS & ACHIEVEMENTS ==================== -->
+    <section id="certifications" class="certifications section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 // Credentials &amp; Milestones</span>
+          <h2 class="section-title">Certifications &amp; Achievements</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">
+            Editable sections for technical certifications, online courses, workshops, hackathons, and academic milestones.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <!-- 1. Technical Certifications -->
+          <article class="cert-card glass-card reveal">
+            <div class="cert-header">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </div>
+              <span class="cert-type">Technical Certification</span>
+            </div>
+            <h3>[Certification Title Placeholder]</h3>
+            <p class="cert-issuer">Issuing Organization: [Provider / Platform Name]</p>
+            <p class="cert-desc">
+              Editable placeholder for verified technical certifications in programming, cloud computing, or web development.
+            </p>
+            <div class="cert-footer">
+              <span class="cert-date">[Month 20XX]</span>
+              <a href="#certifications" class="cert-link" data-placeholder-label="Certificate Credential" data-placeholder-note="Add your certificate verification URL in index.html.">View Credential &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 2. Online Courses -->
+          <article class="cert-card glass-card reveal" data-delay="80">
+            <div class="cert-header">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+              </div>
+              <span class="cert-type">Online Course</span>
+            </div>
+            <h3>[Online Course Title Placeholder]</h3>
+            <p class="cert-issuer">Platform: [Coursera / Udemy / NPTEL / edX]</p>
+            <p class="cert-desc">
+              Editable placeholder for completed online courses covering software engineering, Python, or full-stack fundamentals.
+            </p>
+            <div class="cert-footer">
+              <span class="cert-date">[Month 20XX]</span>
+              <a href="#certifications" class="cert-link" data-placeholder-label="Course Certificate" data-placeholder-note="Add your course completion URL in index.html.">View Credential &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 3. Workshops -->
+          <article class="cert-card glass-card reveal" data-delay="160">
+            <div class="cert-header">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <span class="cert-type">Workshop</span>
+            </div>
+            <h3>[Workshop Name Placeholder]</h3>
+            <p class="cert-issuer">Hosted by: [Institution / Tech Community]</p>
+            <p class="cert-desc">
+              Editable placeholder for hands-on technical workshops, coding bootcamps, and developer training sessions attended.
+            </p>
+            <div class="cert-footer">
+              <span class="cert-date">[Month 20XX]</span>
+              <a href="#certifications" class="cert-link" data-placeholder-label="Workshop Certificate" data-placeholder-note="Add your workshop certificate link in index.html.">View Details &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 4. Hackathons -->
+          <article class="cert-card glass-card reveal" data-delay="240">
+            <div class="cert-header">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <span class="cert-type">Hackathon</span>
+            </div>
+            <h3>[Hackathon Event Placeholder]</h3>
+            <p class="cert-issuer">Organizer: [Hackathon / College / Organization]</p>
+            <p class="cert-desc">
+              Editable placeholder for hackathon participation, team collaboration, rapid prototyping, or challenge milestones.
+            </p>
+            <div class="cert-footer">
+              <span class="cert-date">[Month 20XX]</span>
+              <a href="#certifications" class="cert-link" data-placeholder-label="Hackathon Submission" data-placeholder-note="Add your hackathon certificate or project link in index.html.">View Details &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 5. Academic Achievements -->
+          <article class="cert-card glass-card reveal" data-delay="320">
+            <div class="cert-header">
+              <div class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <span class="cert-type">Academic Achievement</span>
+            </div>
+            <h3>[Academic Milestone Placeholder]</h3>
+            <p class="cert-issuer">Institution: [Your College / Department]</p>
+            <p class="cert-desc">
+              Editable placeholder for academic honors, merit recognitions, seminar presentations, or IT department achievements.
+            </p>
+            <div class="cert-footer">
+              <span class="cert-date">[Academic Year 20XX]</span>
+              <a href="#certifications" class="cert-link" data-placeholder-label="Achievement Record" data-placeholder-note="Add achievement details or supporting link in index.html.">View Record &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 // Get In Touch</span>
+          <h2 class="section-title">Let's Connect!</h2>
+          <div class="section-line"></div>
+          <p class="section-subtitle">
+            Have an interesting idea or opportunity? I'd love to connect and discuss technology, projects and innovation.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details Column -->
+          <div class="contact-info-col reveal">
+            <!-- EDITABLE: Replace placeholder contact details with your real details -->
+            <div class="contact-cards">
+              <div class="contact-info-card glass-card">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div class="contact-meta">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:fathimanuzra.placeholder@example.com" class="contact-value" id="email-placeholder-link">fathimanuzra.placeholder@example.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="fathimanuzra.placeholder@example.com" aria-label="Copy placeholder email address" title="Copy email">
+                  Copy
+                </button>
+              </div>
+
+              <a href="#contact" class="contact-info-card glass-card" data-placeholder-label="GitHub" data-placeholder-note="Replace with https://github.com/your-username in index.html">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                </div>
+                <div class="contact-meta">
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">github.com/[your-username]</span>
+                </div>
+                <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a href="#contact" class="contact-info-card glass-card" data-placeholder-label="LinkedIn" data-placeholder-note="Replace with https://linkedin.com/in/your-username in index.html">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                  </svg>
+                </div>
+                <div class="contact-meta">
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-value">linkedin.com/in/[your-profile]</span>
+                </div>
+                <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+
+              <a href="#contact" class="contact-info-card glass-card" data-placeholder-label="Instagram" data-placeholder-note="Replace with https://instagram.com/your-handle in index.html">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                  </svg>
+                </div>
+                <div class="contact-meta">
+                  <span class="contact-label">Instagram</span>
+                  <span class="contact-value">@[your.handle]</span>
+                </div>
+                <span class="contact-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-col reveal" data-delay="120">
+            <!--
+              STATIC FORM CONFIGURATION:
+              Option A (Formspree): Replace action="https://formspree.io/f/YOUR_FORM_ID" with your Formspree endpoint.
+              Option B (Web3Forms): Set data-form-provider="web3forms" and add hidden input access_key.
+              Option C (Netlify Forms): When hosted on Netlify, add data-netlify="true" to the form.
+            -->
+            <form
+              id="contact-form"
+              class="contact-form glass-card"
+              action="https://formspree.io/f/YOUR_FORM_ID"
+              method="POST"
+              data-form-endpoint="https://formspree.io/f/YOUR_FORM_ID"
+              novalidate
+            >
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="Project collaboration, opportunity, or hello"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                <span>Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+
+              <p class="form-config-hint">
+                Static form ready for <strong>Formspree</strong>, <strong>Web3Forms</strong>, or <strong>Netlify Forms</strong>. Update <code>data-form-endpoint</code> in <code>index.html</code> to activate live email delivery.
+              </p>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">FATHIMANUZRA</span>
+        <p class="footer-tagline">B.Tech Information Technology Student</p>
+        <p class="footer-credit">Designed with passion and creativity.</p>
+      </div>
+
+      <div class="footer-socials" aria-label="Footer Social Links">
+        <a href="#contact" class="social-icon-link" data-placeholder-label="GitHub Profile" data-placeholder-note="Update your GitHub URL in index.html" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
+        <a href="#contact" class="social-icon-link" data-placeholder-label="LinkedIn Profile" data-placeholder-note="Update your LinkedIn URL in index.html" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+        </a>
+        <a href="#contact" class="social-icon-link" data-placeholder-label="Instagram Profile" data-placeholder-note="Update your Instagram URL in index.html" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </a>
+        <a href="#contact" class="social-icon-link" aria-label="Contact Section">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="current-year"></span> FATHIMANUZRA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Interactive Toast Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Main JavaScript -->
+  <script src="./js/script.js"></script>
+</body>
+</html>
